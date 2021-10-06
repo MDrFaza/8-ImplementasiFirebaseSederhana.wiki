@@ -1,0 +1,8 @@
+## Technical Design
+### Class Diagram
+Berikut adalah diagram kelas yang digunakan dalam Incremental Game :
+![Diagram Kelas](./image/ClassDiagram.png)
+
+### Activity Diagram
+Diagram aktivitas untuk menggambarkan alur permainan dalam Incremental Game adalah sebagai berikut :
+![Diagram Aktivitas](./image/ActivityDiagram.png)
