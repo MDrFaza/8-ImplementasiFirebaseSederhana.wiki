@@ -1,1 +1,5 @@
-Welcome to the 8-ImplementasiFirebaseSederhana wiki!
+# Technical Design Document
+
+***
+
+## [Incremental Game]
